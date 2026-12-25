@@ -5,11 +5,12 @@ import pandas as pd
 
 
 class YFinanceProvider(MarketDataProvider):
-    
+
     dat = yf.Ticker("AAPL")
     dat.history(period='1mo')
 
     def get_quote(self, symbol):
+        
         return dat.fast_info
 
 
